@@ -23,28 +23,6 @@ function UserDashboard() {
           </p>
         </div>
 
-        {/* Statistics */}
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {stats.map((stat) => (
-            <div
-              key={stat.title}
-              className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
-            >
-              <p className="text-sm font-medium text-slate-500">
-                {stat.title}
-              </p>
-
-              <h2 className="mt-3 text-3xl font-extrabold text-slate-900">
-                {stat.value}
-              </h2>
-
-              <p className="mt-2 text-sm text-slate-400">
-                {stat.description}
-              </p>
-            </div>
-          ))}
-        </div>
-
         {/* Actions */}
         <div className="mt-10">
           <h2 className="mb-5 text-xl font-bold text-slate-900">
