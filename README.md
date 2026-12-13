@@ -142,37 +142,19 @@ Open http://localhost:5173 in your browser.
 
 The following accounts are intended for testing the deployed application:
 
-| Role | Email | Password
-|---|---|
-| Admin | `udaynandaniya5@gmail.com` | 123456789
-| User | `udaynandaniya89@gmail.com` | 123456789
-| User | `ritesh@gmail.com` | 123456789
-| User | `codehubvibe@gmail.com` | 123456789
+| Role | Email | Password |
+|---|---|---|
+| Admin | `udaynandaniya5@gmail.com` | 123456789 |
+| User | `udaynandaniya89@gmail.com` | 123456789 |
+| User | `ritesh@gmail.com` | 123456789 |
+| User | `codehubvibe@gmail.com` | 123456789 |
  
 For security, demo passwords are == 123456789
 ## Screenshots
 
-| Page | Screenshot |
-|---|---|
-| Login | ![Login](screenshots/login.png) |
-| Events | ![Events](screenshots/events.png) |
-| My Bookings | ![My Bookings](screenshots/my-bookings.png) |
-| Admin Panel | ![Admin](screenshots/admin.png) |
-
 ## My AI Usage
 
-**Tool used:** Claude (Anthropic)
-
-**How I used it:**
-- Learned the TDD (Red, Green, Refactor) workflow.
-- Reviewed the React admin page and improved event form date validation.
-- Used AI assistance while drafting and improving project documentation.
-
-**Reflection:**
-
-AI helped speed up boilerplate development and identify edge cases. I reviewed the generated suggestions and worked on implementing and understanding the application.
-
-The full chat history is available in the [`prompts/`](./prompts) folder.
+**Tool used:** Claude (Anthropic) , ChatGPT 
 
 ## Author
 
