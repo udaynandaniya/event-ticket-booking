@@ -1,5 +1,6 @@
 
 import Navbar from "../../components/Navbar";
+import { Link } from "react-router-dom";
 
 function UserDashboard() {
   const stats = [
@@ -77,12 +78,12 @@ function UserDashboard() {
                 Find upcoming events and book your tickets.
               </p>
 
-              <a
-                href="user/events"
+              <Link
+                to="/events"
                 className="mt-5 inline-block rounded-lg bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700"
-              >
+                >
                 Explore Events
-              </a>
+                </Link>
             </div>
 
             <div className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
@@ -94,12 +95,12 @@ function UserDashboard() {
                 Check your tickets and booking history.
               </p>
 
-              <a
-                href="user/MyBookings"
+              <Link
+                to="/bookings"
                 className="mt-5 inline-block rounded-lg bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700"
-              >
+                >
                 View Bookings
-              </a>
+                </Link>
             </div>
           </div>
         </div>
