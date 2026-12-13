@@ -2,10 +2,10 @@ const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 const prisma = require("../config/prisma");
 
+require("dotenv").config();
 
 const register = async ( req , res ) =>{
     try{
-        console.log("Register API reached!");
         const {name , email, password} = req.body;
 
         if(!name || !email || !password) {
@@ -61,7 +61,7 @@ const register = async ( req , res ) =>{
             email : normalizedEmail,
             password : hashedPassword,
             role:
-            normalizedEmail === "udaynandaniya5@gmail.com"
+            normalizedEmail === process.env.ADMIN_EMAIL
             ? "ADMIN"
             : "USER",
         },
@@ -167,7 +167,6 @@ const login = async (req, res) => {
     });
   }
 };
-
 
 module.exports = { register, login };
 
