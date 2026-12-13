@@ -1,25 +1,8 @@
-
 import Navbar from "../../components/Navbar";
 import { Link } from "react-router-dom";
 
 function UserDashboard() {
-  const stats = [
-    {
-      title: "My Bookings",
-      value: "0",
-      description: "Total reservations",
-    },
-    {
-      title: "Upcoming Events",
-      value: "0",
-      description: "Events to attend",
-    },
-    {
-      title: "Completed Events",
-      value: "0",
-      description: "Events attended",
-    },
-  ];
+  
 
   return (
     <div className="min-h-screen bg-slate-50">
